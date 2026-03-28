@@ -1,0 +1,16 @@
+# Built artifacts
+dist/
+
+# Eval test data
+evals/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
